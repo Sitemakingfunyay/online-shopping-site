@@ -3,8 +3,8 @@
     {
       "sys": { "id": "1" },
       "fields": {
-        "title": "Not Sarcastic T-Shirt",
-        "price": 25.00,
+        "title": "Galaxy S10 5G",
+        "price": 950.00,
         "image": { "fields": { "file": { "url": "./images/product-1.jpeg" } } }
       }
     },
