@@ -128,5 +128,21 @@
         }
       }
     }
+      {
+      "sys": {
+        "id": "13"
+      },
+      "fields": {
+        "title": "Blue Jeans",
+        "price": 289.99,
+        "image": {
+          "fields": {
+            "file": {
+              "url": "./images/product-12.jpeg"
+            }
+          }
+        }
+      }
+    },
   ]
 }
